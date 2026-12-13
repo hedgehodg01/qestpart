@@ -1,5 +1,5 @@
 // URL вашего развёрнутого Google Apps Script (см. README.md)
-const EMAIL_ENDPOINT = 'https://script.google.com/macros/s/AKfycby3FPCDf15rQrt6ulIxn17lVHFuV6ijjGT2QJKmoeLnrLcEMgTnZQZx0XWEn-KZKGFG/exec';
+const EMAIL_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyP0LqEIRICXVzkCba1YP6MOtEUndgYqCwwrbDqbtjHPF9lgZ6Zg09vXctonLWykj2Y/exec';
 
 // Путь к аудиофайлу на вашем сайте GitHub Pages
 const QUEST_AUDIO_FILENAME = 'quest.wav';
