@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Терминал Квеста</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <header class="card-header">
+        <span class="badge">QUEST TERMINAL</span>
+        <h1>Введите послание</h1>
+        <p class="subtitle">Отправьте слово или фразу, чтобы получить ответ. Для получения аудиофайла укажите почту.</p>
+      </header>
+
+      <form id="quest-form" class="quest-form" novalidate>
+        <div class="field">
+          <label for="words-input">Слово или словосочетание</label>
+          <input
+            type="text"
+            id="words-input"
+            name="words"
+            placeholder="Например: привет"
+            autocomplete="off"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="email-input">Электронная почта <span class="optional">(для получения файла)</span></label>
+          <input
+            type="email"
+            id="email-input"
+            name="email"
+            placeholder="name@example.com"
+            autocomplete="email"
+          >
+        </div>
+
+        <button type="submit" id="submit-btn" class="btn">Отправить</button>
+      </form>
+
+      <div id="response-box" class="response-box hidden" aria-live="polite">
+        <div class="response-label">Ответ системы:</div>
+        <p id="response-text" class="response-text"></p>
+        <p id="email-status" class="email-status hidden"></p>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
